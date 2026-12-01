@@ -1,0 +1,13 @@
+dialect,WER,CER,paper_WER,paper_CER,match
+Comilla,65.0,28.3,65.0,28.3,PASS
+Tangail,64.4,27.7,64.4,27.7,PASS
+Habiganj,89.3,51.7,89.3,51.7,PASS
+Narail,88.8,59.0,88.8,59.0,PASS
+Narsingdi,91.7,60.7,91.7,60.7,PASS
+Barishal,91.7,63.4,91.7,63.4,PASS
+Sylhet,92.5,62.7,92.5,62.7,PASS
+Rangpur,95.1,70.0,95.1,70.0,PASS
+Noakhali,98.0,77.8,98.0,77.8,PASS
+Sandwip,97.7,77.2,97.7,77.2,PASS
+Kishoreganj,96.3,75.9,96.3,75.9,PASS
+Chittagong,97.7,67.4,97.7,67.4,PASS
