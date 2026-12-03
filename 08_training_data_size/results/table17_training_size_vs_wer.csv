@@ -1,0 +1,13 @@
+dialect,training_utterances,WER,match
+comilla,254,42.8,PASS
+tangail,1017,45.0,PASS
+habiganj,936,64.1,PASS
+narail,1487,69.7,PASS
+narsingdi,1099,70.1,PASS
+barishal,804,74.7,PASS
+sylhet,6100,75.6,PASS
+rangpur,1038,79.7,PASS
+noakhali,222,80.6,PASS
+sandwip,1048,84.9,PASS
+kishoreganj,1639,86.8,PASS
+chittagong,1405,87.5,PASS
