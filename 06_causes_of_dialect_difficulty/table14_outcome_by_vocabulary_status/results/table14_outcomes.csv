@@ -1,0 +1,5 @@
+system,word_type,words,correct_pct,substituted_pct,deleted_pct
+Greedy,In vocabulary,71868,27.6,59.1,13.3
+Greedy,OOV,6892,7.3,78.8,13.9
+Final (5-gram),In vocabulary,71868,33.3,46.2,20.5
+Final (5-gram),OOV,6892,1.2,73.2,25.6
