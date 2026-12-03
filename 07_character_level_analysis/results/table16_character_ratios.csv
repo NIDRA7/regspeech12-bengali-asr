@@ -1,0 +1,6 @@
+category,in_reference,in_output,production_ratio,match
+Vowel signs,105557,93108,0.882,PASS
+Simple consonants,164241,142100,0.865,PASS
+Nukta-bearing characters,9428,6721,0.713,PASS
+Conjunct consonants,10264,6447,0.628,PASS
+Independent vowels,37462,23050,0.615,PASS
